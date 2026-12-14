@@ -50,8 +50,9 @@ export default function Home() {
 
 function AuthedHome() {
   const {
-    state,
-    resetAll,
+  state,
+  replaceState,
+  resetAll,
     resetSection,
     setLinkedBudget,
     settlePenalties,
