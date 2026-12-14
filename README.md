@@ -1,0 +1,1 @@
+# Personal OS\n\nGitHub Pages 纯静态部署版本。部署说明请看 [DEPLOY.md](./DEPLOY.md)。\n
